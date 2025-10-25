@@ -1,0 +1,248 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Restaurant</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Qeybta La Xiriirka */
+.contact-section {
+    background-color: black;
+    padding: 50px 20px;
+    text-align: center;
+    color: white;
+}
+.contact-section h2 {
+    color: #facc15; /* Yellow */
+    font-size: 28px;
+}
+.contact-form input, .contact-form textarea {
+    width: 80%;
+    max-width: 500px;
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 5px;
+}
+.contact-form button {
+    background-color: #facc15;
+    color: black;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.contact-form button:hover {
+    background-color: #eab308;
+}
+
+/* Qeybta Location */
+.location {
+    margin-top: 30px;
+}
+iframe {
+    width: 80%;
+    max-width: 600px;
+    height: 300px;
+    border-radius: 10px;
+}
+
+/* Qeybta Baraha Bulshada */
+.social-icons {
+    margin-top: 20px;
+}
+.social-icons a {
+    color: white;
+    margin: 0 10px;
+    font-size: 24px;
+    text-decoration: none;
+}
+.social-icons a:hover {
+    color: #facc15;
+}
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            
+                
+            
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header><section class="hero" id="home" style="background-image: url('background\ 4.jpg.jpg'); background-size: cover; background-position: center;">
+    <div class="hero-content">
+        <h1>Welcome to Our Restaurant</h1>
+        <p>Experience the best dining with our delicious meals</p>
+        <a href="menu.html" class="btn">View Menu</a>
+    </div>
+</section>
+
+}
+</style>
+<section class="about">
+    <div class="about-container">
+        <div class="about-text">
+            <h2>About Us</h2>
+            <p>Welcome to our restaurant! We serve delicious and high-quality meals in a modern, cozy atmosphere. Our chefs use only the freshest ingredients to create a unique dining experience for you. Whether you are here for a casual meal, a family gathering, or a special occasion, we strive to provide the best service and an unforgettable culinary experience. Our menu is crafted with a variety of dishes, from classic favorites to contemporary specialties, ensuring that there is something for everyone. We believe in creating a warm and inviting space where customers feel at home while enjoying their meals. Join us for an exquisite dining experience that celebrates flavors, quality, and hospitality.</p>
+        </div>
+        <div class="about-image">
+            <img src="about 2.png.jpeg" alt="Restaurant Interior">
+        </div>
+    </div>
+</section><style>
+.about {
+    padding: 50px;
+    background-color: #f8f8f8;
+    text-align: center;
+}
+
+.about-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+
+.about-text {
+    max-width: 500px;
+    opacity: 0;
+    transform: translateX(-50px);
+    transition: opacity 1s ease-out, transform 1s ease-out;
+}
+
+.about-text h2 {
+    font-size: 2.5em;
+    color: #333;
+}
+
+.about-text p {
+    font-size: 1.2em;
+    color: #666;
+}
+
+.about-image img {
+    width: 400px;
+    border-radius: 10px;
+    opacity: 0;
+    transform: translateX(50px);
+    transition: opacity 1s ease-out, transform 1s ease-out;
+}
+</style><script>
+document.addEventListener("DOMContentLoaded", function () {
+    const aboutSection = document.querySelector(".about");
+    const aboutText = document.querySelector(".about-text");
+    const aboutImage = document.querySelector(".about-image img");
+
+    function checkScroll() {
+        const sectionPosition = aboutSection.getBoundingClientRect().top;
+        const screenPosition = window.innerHeight / 1.2;
+        
+        if (sectionPosition < screenPosition) {
+            aboutText.style.opacity = "1";
+            aboutText.style.transform = "translateX(0)";
+            aboutImage.style.opacity = "1";
+            aboutImage.style.transform = "translateX(0)";
+        }
+    }
+    
+    window.addEventListener("scroll", checkScroll);
+});
+</script>
+<div class="reviews-container">
+    <div class="review active">
+      <p>"Cunto aad u macaan iyo adeeg aad u wanaagsan! Waxaan aad ugu bogay dalabka degdega ah."</p>
+      <h4>- Anfac</h4>
+      <div class="stars">★★★★★</div>
+    </div>
+    <div class="review">
+      <p>"Maqaayad si heer sare ah loo nashqadeeyey, raashin tayo sare leh! Waxaan si joogto ah u imaan doonaa."</p>
+      <h4>- Cabdiqaadir</h4>
+      <div class="stars">★★★★☆</div>
+    </div>
+    <div class="review">
+      <p>"Adeeg wanaagsan iyo cunto dhadhan fiican leh. Qiimaha aad u macquul ah!"</p>
+      <h4>- Nimco</h4>
+      <div class="stars">★★★★★</div>
+    </div>
+    <div class="review">
+      <p>"Cunto lagu raaxaysto, adeeg degdeg ah, iyo jawi aad u qurux badan!"</p>
+      <h4>- Xasan</h4>
+      <div class="stars">★★★★☆</div>
+    </div>
+  </div><style>
+    .reviews-container {
+      width: 100%;
+      max-width: 600px;
+      margin: auto;
+      overflow: hidden;
+      position: relative;
+      background:rgb(159, 14, 14);
+      backdrop-filter: blur(15px);
+      padding: 20px;
+      border-radius: 15px;
+      color: white;
+    }
+    .review {
+      text-align: center;
+      font-size: 18px;
+      padding: 20px;
+      opacity: 0;
+      transition: opacity 1s ease-in-out;
+    }
+    .review.active {
+      opacity: 1;
+    }
+    .stars {
+      color: gold;
+      font-size: 20px;
+    }
+  </style><script>
+    let reviews = document.querySelectorAll(".review");
+    let index = 0;
+  
+    function showReview() {
+      reviews.forEach((rev) => rev.classList.remove("active"));
+      reviews[index].classList.add("active");
+      index = (index + 1) % reviews.length;
+    }
+  
+    showReview();
+    setInterval(showReview, 3000);
+  </script>
+  <!-- Qeybta Contact & Location -->
+<div class="contact-section">
+    <h2>La Xiriir Maqaayada</h2>
+    <div class="contact-form">
+        <input type="text" placeholder="Magacaaga" required><br>
+        <input type="email" placeholder="Email-kaaga" required><br>
+        <textarea rows="4" placeholder="Fariintaada"></textarea><br>
+        <button>Dir Fariin</button>
+    </div>
+
+    <div class="location">
+        <h2>Goobta Aan Ku Nahay</h2>
+        <!-- Google Maps Embed -->
+        <iframe src="https://www.google.com/maps/embed?..."></iframe>
+    </div>
+
+    <div class="social-icons">
+        <h2>Raac Baraha Bulshada</h2>
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+    </div>
+</div>
+
+      
+
+<script src="script.js"></script>
+
+
+</body>
+</html>
